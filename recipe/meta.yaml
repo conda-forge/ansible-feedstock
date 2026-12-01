@@ -1,6 +1,6 @@
-{% set python_min = "3.12" %}
+{% set python_min = "3.13" %}
 {% set name = "ansible" %}
-{% set version = "14.7.0" %}
+{% set version = "15.1.0" %}
 
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 453140c26ff1707185cf1ee10c568c3ef6deb84a0d76b4a06c8b31a156f38ce7
+  sha256: 17d608b6d4e6f6425f0cd1f53dd055fd24f2ea5928e405cf32dcf4b922902fbf
 
 build:
   entry_points:
@@ -25,7 +25,7 @@ requirements:
     - setuptools
   run:
     - python >={{ python_min }}
-    - ansible-core >=2.21.7,<2.22.dev0
+    - ansible-core >=2.22.1,<2.23.dev0
     # https://docs.ansible.com/ansible/latest/user_guide/windows_faq.html#can-ansible-run-on-windows
     - __unix
 
